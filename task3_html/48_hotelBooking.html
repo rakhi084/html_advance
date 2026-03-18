@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>hotel</title>
+    <style>
+      form {
+        width: 400px;
+        margin: auto;
+        border: 2px solid black;
+        padding: 25px;
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+      }
+      input {
+        padding: 10px;
+        margin: 10px;
+      }
+      button {
+        width: 100%;
+        padding: 10px;
+        background-color: #d45b1c;
+        color: white;
+        border: none;
+        margin-top: 20px;
+      }
+    </style>
+  </head>
+  <body>
+    <!--strating the form -->
+    <form>
+      <label> Guest NAME</label>
+      <input type="text" required placeholder="enter your name" /><br />
+      <label>Email</label>
+      <input type="email" required placeholder="enter your email" /><br />
+      <label>check in</label>
+      <input type="date" required /><br />
+      <label>check out</label>
+      <input type="date" required /><br />
+      <label>Room Type</label>
+      <select required>
+        <option value="">Select room</option>
+        <option>Single</option>
+        <option>Double</option>
+        <option>Suite</option>
+      </select>
+      <br />
+      <button type="submit">book now</button>
+    </form>
+    <!--ending the for-->
+  </body>
+</html>

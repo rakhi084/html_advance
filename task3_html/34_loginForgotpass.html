@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>login</title>
+    <style>
+        form{
+            border: 2px solid black;
+            width: 300px;
+            margin: auto;
+            padding: 10px;
+
+        }
+        input{
+            margin: 10px;
+        }
+        a{
+            text-decoration: none;
+            color:whitesmoke;
+            border: 1px solid black;
+            padding: 3px;
+            background-color: black;
+            border-radius: 10px;
+
+        }
+    </style>
+</head>
+<body>
+    <!--login with forget password button-->
+    <form>
+        <label for="username">username: </label>
+        <input type="text" name="username" id="username" placeholder="enter your username"><br>
+        <label for="password">password: </label>
+        <input type="password" name="password" id="password" placeholder="enter your password"><br>
+        <input type="submit" value="submit">
+        <!--forget password-->
+        <span><a href="#">forgot password</a></span>
+    </form>
+    <!--end of form-->
+</body>
+</html>

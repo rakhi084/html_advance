@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>gallery</title>
+    <style>
+        /* galary styling usinf the grid max only 2 imges for rows */
+        .container
+        {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .main-con{
+            display:grid;
+            grid-template-columns:400px 400px;
+            grid-template-rows: 400px 400px;
+            gap: 20px;
+            
+
+        }
+        img{
+            width: 400px;
+            height: 400px;
+            padding: 10px;
+        }
+        h1{
+            text-align: center;
+        }
+        /* usinf the media queries for responsive in mobile layout only one image for the row */
+        @media  (max-width: 600px) {
+            .main-con{
+                display:grid;
+                grid-template-columns: 200px 200px;
+                grid-template-rows: 200px 200px;
+                gap: 10px;
+            }
+            img{
+                width: 200px;
+                height: 200px;
+                padding: 5px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <h1>gallery</h1>
+    <div class="container">
+        <!--using the grid for the gllery -->
+        
+    <div class="main-con">
+        <img src="https://i.pinimg.com/736x/88/b0/67/88b0675df7f4ca675e846e66125117e3.jpg">
+        <img src="https://i.pinimg.com/736x/73/72/47/73724748ba1887a1e8ad8bb4b8b7eb41.jpg">
+        <img src="https://i.pinimg.com/736x/bf/3b/61/bf3b619167a7911bfc464d6ce706f21e.jpg">
+        <img src="https://i.pinimg.com/736x/f3/e4/e2/f3e4e22cea1ea81e9188e60eb7dd8950.jpg">
+        <img src="https://i.pinimg.com/736x/40/e5/ce/40e5ceb33e219fa5a4088ecc53286823.jpg">
+        <img src="https://i.pinimg.com/736x/68/30/02/683002e0aabd05d6407e09d62c27c679.jpg">
+        <img src="https://i.pinimg.com/736x/6c/92/70/6c9270606e56cd7e44d428abca6b1d83.jpg">
+  
+        <img src="https://i.pinimg.com/736x/73/72/47/73724748ba1887a1e8ad8bb4b8b7eb41.jpg">
+        <img src="https://i.pinimg.com/736x/bf/3b/61/bf3b619167a7911bfc464d6ce706f21e.jpg">
+        <img src="https://i.pinimg.com/736x/f3/e4/e2/f3e4e22cea1ea81e9188e60eb7dd8950.jpg">
+        <img src="https://i.pinimg.com/736x/40/e5/ce/40e5ceb33e219fa5a4088ecc53286823.jpg">
+        <img src="https://i.pinimg.com/736x/68/30/02/683002e0aabd05d6407e09d62c27c679.jpg">
+        <img src="https://i.pinimg.com/736x/6c/92/70/6c9270606e56cd7e44d428abca6b1d83.jpg">
+
+        <img src="https://i.pinimg.com/736x/73/72/47/73724748ba1887a1e8ad8bb4b8b7eb41.jpg">
+        <img src="https://i.pinimg.com/736x/bf/3b/61/bf3b619167a7911bfc464d6ce706f21e.jpg">
+        <img src="https://i.pinimg.com/736x/f3/e4/e2/f3e4e22cea1ea81e9188e60eb7dd8950.jpg">
+        <img src="https://i.pinimg.com/736x/40/e5/ce/40e5ceb33e219fa5a4088ecc53286823.jpg">
+        <img src="https://i.pinimg.com/736x/68/30/02/683002e0aabd05d6407e09d62c27c679.jpg">
+        <img src="https://i.pinimg.com/736x/6c/92/70/6c9270606e56cd7e44d428abca6b1d83.jpg">
+  
+        <img src="https://i.pinimg.com/736x/73/72/47/73724748ba1887a1e8ad8bb4b8b7eb41.jpg">
+        <img src="https://i.pinimg.com/736x/bf/3b/61/bf3b619167a7911bfc464d6ce706f21e.jpg">
+        <img src="https://i.pinimg.com/736x/f3/e4/e2/f3e4e22cea1ea81e9188e60eb7dd8950.jpg">
+        <img src="https://i.pinimg.com/736x/40/e5/ce/40e5ceb33e219fa5a4088ecc53286823.jpg">
+        <img src="https://i.pinimg.com/736x/68/30/02/683002e0aabd05d6407e09d62c27c679.jpg">
+        <img src="https://i.pinimg.com/736x/6c/92/70/6c9270606e56cd7e44d428abca6b1d83.jpg">
+        <img src="https://i.pinimg.com/736x/73/72/47/73724748ba1887a1e8ad8bb4b8b7eb41.jpg">
+        <img src="https://i.pinimg.com/736x/bf/3b/61/bf3b619167a7911bfc464d6ce706f21e.jpg">
+        <img src="https://i.pinimg.com/736x/f3/e4/e2/f3e4e22cea1ea81e9188e60eb7dd8950.jpg">
+        <img src="https://i.pinimg.com/736x/40/e5/ce/40e5ceb33e219fa5a4088ecc53286823.jpg">
+        <img src="https://i.pinimg.com/736x/68/30/02/683002e0aabd05d6407e09d62c27c679.jpg">
+        <img src="https://i.pinimg.com/736x/6c/92/70/6c9270606e56cd7e44d428abca6b1d83.jpg">
+        <img src="https://i.pinimg.com/736x/73/72/47/73724748ba1887a1e8ad8bb4b8b7eb41.jpg">
+        <img src="https://i.pinimg.com/736x/bf/3b/61/bf3b619167a7911bfc464d6ce706f21e.jpg">
+        <img src="https://i.pinimg.com/736x/f3/e4/e2/f3e4e22cea1ea81e9188e60eb7dd8950.jpg">
+        <img src="https://i.pinimg.com/736x/40/e5/ce/40e5ceb33e219fa5a4088ecc53286823.jpg">
+        <img src="https://i.pinimg.com/736x/68/30/02/683002e0aabd05d6407e09d62c27c679.jpg">
+        <img src="https://i.pinimg.com/736x/6c/92/70/6c9270606e56cd7e44d428abca6b1d83.jpg">
+    </div>
+    <!--end of the main container of images -->
+    </div>
+</body>
+</html>

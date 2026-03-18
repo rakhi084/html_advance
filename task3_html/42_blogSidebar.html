@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>blogsidebar</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Bungee&family=Gravitas+One&family=Permanent+Marker&family=Smooch+Sans:wght@100..900&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      /* it is side bar styling*/
+      .stack-nav {
+        width: 20%;
+        height: 100vh;
+        background: #2c2c2c;
+        color: white;
+      }
+      header {
+        text-align: center;
+      }
+      .parent-div {
+        display: flex;
+        gap: 30px;
+
+        
+      }
+      .main-con {
+        display: flex;
+        flex-direction: column;
+        /* width: 85%; */
+      }
+      .post {
+        background: white;
+        padding: 20px;
+        margin-bottom: 20px;
+        border-radius: 8px;
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>blogs</h1>
+    </header>
+    <!--it is parent container-->
+    <!--it is vertical nav bar -->
+    <div class="parent-div">
+      <div class="stack-nav">
+        <div class="sidebar">
+          <nav>
+            <h3>MENU</h3>
+            <!--the nav bar -->
+            <!--it is links-->
+            <ul>
+              <li><a href="#">home</a></li>
+              <li><a href="#">about</a></li>
+              <li><a href="#">contact</a></li>
+            </ul>
+          </nav>
+        </div>
+      </div>
+<!--it is blog content-->
+      <div class="main-con">
+        <article class="post">
+          <h2>
+            <a href="#">
+              A Complete Guide to useEffect
+            </a>
+          </h2>
+          <small>By rakhi mamidi • React</small>
+          <p>
+            A deep dive into how useEffect works, common mistakes, and how to
+            think about effects correctly.
+          </p>
+        </article>
+        <!--it is article -->
+        <article class="post">
+          <h2>
+            <a
+              href="#"
+              target="_blank"
+            >
+              JavaScript Closures Explained
+            </a>
+          </h2>
+          <small>By rc • JavaScript</small>
+          <p>
+            Closures are one of the most powerful — and confusing — features of
+            JavaScript. This article explains how closures work, why they exist,
+            and how they are used in real-world JavaScript applications.
+          </p>
+        </article>
+        <!--end of the article-->
+        <article class="post">
+          <h2>
+            <a
+              href="https://overreacted.io/a-complete-guide-to-useeffect/"
+              target="_blank"
+            >
+              A Complete Guide to useEffect
+            </a>
+          </h2>
+          <small>By Rm • React</small>
+          <p>
+            useEffect is often misunderstood. This guide explains effects
+            step-by-step, covering mental models, common mistakes, and how React
+            actually runs effects under the hood.
+          </p>
+        </article>
+      </div>
+    </div>
+  </body>
+</html>

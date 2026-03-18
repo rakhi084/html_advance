@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>table with alternate color</title>
+    <style>
+      /*using the nth child to style the table concept alternate color even or odd */
+        tr:nth-child(even){
+            background-color: aqua;
+        }
+        tr:nth-child(odd){
+            background-color: burlywood;
+        }
+    </style>
+  </head>
+  <body>
+    <!--creating the table -->
+    <table border="1">
+      <tr>
+        <th>name</th>
+        <th>age</th>
+        <th>gender</th>
+      </tr>
+      <tr>
+        <td>ram</td>
+        <td>23</td>
+        <td>male</td>
+      </tr>
+      <tr>
+        <td>shyam</td>
+        <td>23</td>
+        <td>male</td>
+      </tr>
+      <tr>
+        <td>gita</td>
+        <td>23</td>
+        <td>female</td>
+      </tr>
+    </table>
+    <!--end of the table-->
+  </body>
+</html>

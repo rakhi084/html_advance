@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .form-section{
+            width: 100%;
+            height: 100vh;
+            background-color: antiquewhite;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+           
+
+        }
+        form{
+            border: none;
+            box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+            padding: 10px;
+            border-radius: 15px;
+           
+            /* width: 50%; */
+        }
+        input{
+            margin: 10px;
+            height: 20px;
+        }
+        a{
+            text-decoration: none;
+            background-color: #d45b1c;
+            color: white;
+            padding: 10px;
+            border-radius: 10px;
+            margin-top: 10px;
+        }
+        .preview-section{
+            
+            width: 60%;
+            height: 100vh;
+            background-color: antiquewhite;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            border: none;
+            box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+            padding: 10px;
+            border-radius: 15px;
+            font-size: 20px;
+        }
+        #res-pre{
+            display: flex;
+            justify-content: center;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+
+  <!-- FORM -->
+  <div class="form-section">
+    <h3>Enter Your Details</h3>
+    <form>
+      <label>Name</label>
+      <input type="text"><br>
+
+      <label>Email</label>
+      <input type="email"><br>
+
+      <label>Phone</label>
+      <input type="text"><br>
+
+      <label>Skills</label>
+      <textarea rows="3"></textarea><br>
+
+      <label>Experience</label>
+      <textarea rows="3"></textarea><br>
+
+      <label>Education</label>
+      <textarea rows="3"></textarea>
+      <br>
+
+      
+    </form>
+    <a href="#res-pre">Preview</a>
+  </div>
+
+  <!-- RESUME PREVIEW -->
+
+<section id="res-pre">
+  <div class="preview-section">
+    <h3>Resume Preview</h3>
+
+    <h2>Rakhi chander</h2>
+    <p>Email: rakhichander@email.com</p>
+    <p>Phone: 9876543210</p>
+
+    <hr>
+
+    <h4>Skills</h4>
+    <p>HTML, CSS, JavaScript</p>
+
+    <h4>Experience</h4>
+    <p>Fresher / Web Developer</p>
+
+    <h4>Education</h4>
+    <p>B.tech</p>
+  </div>
+  </section>
+
+</div>
+ 
+</body>
+</html>

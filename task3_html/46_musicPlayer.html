@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>music player</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.0/css/all.min.css"
+    />
+    <style>
+      /*styling the image*/
+      .img-con {
+        height: 200px;
+        width: 200px;
+      }
+      img {
+        width: 80%;
+        height: 100%;
+        border-radius: 30px;
+      }
+      .strip {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        width: 100%;
+      }
+      /*it is parent container  styling */
+      .parent-con {
+        width: 300px;
+        height: 350px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+        padding: 20px;
+        border: none;
+        border-radius: 30px;
+        box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+      }
+      /*it is icons which are in controls*/
+      .controls {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        width: 100%;
+      }
+      /*it line which is done by progress*/
+      .prog{
+       width: 300px;
+  height: 5px;
+  
+  color: black;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="parent-con">
+      <!--song img-->
+      <img src="./assets/music.png" alt="" />
+<!--icons on the song-->
+      <div class="strip">
+        <i class="fa-regular fa-heart"></i>
+        <p><b>neeli meghamula lo</b></p>
+        <i class="fa-solid fa-ellipsis"></i>
+      </div>
+      <div class="pro">
+        <progress class="prog"  max="100"></progress>
+      </div>
+      <div class="controls">
+        <i class="fa-solid fa-shuffle"></i>
+        <i class="fa-solid fa-backward"></i>
+        <i class="fa-solid fa-play"></i>
+        <i class="fa-solid fa-forward"></i>
+        <i class="fa-solid fa-repeat"></i>
+      </div>
+    </div>
+  </body>
+</html>

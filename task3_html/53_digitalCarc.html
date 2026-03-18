@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>business card</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.0/css/all.min.css"
+    />
+    <style>
+      .par-con {
+        border: 2px solid black;
+        margin: 10px;
+        padding: 10px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+
+        width: 300px;
+      }
+      img {
+        width: 75%;
+        height: 25%;
+        border-radius: 50%;
+      }
+      span{
+        margin-left: 30px;
+      }
+      .table{
+
+        border-spacing: 20px;
+        padding: 10px;
+      }
+    </style>
+  </head>
+  <body>
+    <!--parent container-->
+    <div class="par-con">
+      <h3>business card</h3>
+      <img src="./assets/pht 1_1.jpeg" alt="img" />
+      <p>Rakhi chander</p>
+      <p>Full stack developer</p>
+      <!-- <div class="con">
+        <i class="fa-solid fa-phone"></i>
+        <span>234568888</span>
+      </div>
+      <div class="con">
+        <i class="fa-solid fa-envelope"></i>
+        <span>rakhi@gmail.com</span>
+      </div>
+      <div class="con">
+        <i class="fa-solid fa-location-dot"></i>
+        <span>hyberbad</span>
+      </div> -->
+
+<!--table toshw details-->
+      <table class="table">
+        <tr>
+          <td><i class="fa-solid fa-phone"></i></td>
+          <td>234568888</td>
+        </tr>
+        <tr>
+          <td><i class="fa-solid fa-envelope"></i></td>
+          <td>rakhi@gmail.com</td>
+        </tr>
+        <tr>
+          <td><i class="fa-solid fa-location-dot"></i></td>
+          <td>hyberbad</td>
+        </tr>
+      </table>
+    </div>
+  </body>
+</html>

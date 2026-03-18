@@ -1,0 +1,44 @@
+
+*{
+    margin: 0;
+    padding: 0;
+}.head-con{
+ display: flex;
+ justify-content: space-around; 
+ background-color: antiquewhite;  
+ padding: 20px;
+}
+.head-con ul{
+    display: flex;
+    list-style-type: none;
+    gap: 40px;
+    font-size: 20px;
+}
+.head-con span{
+    font-size: 40px;
+}
+/*styling main pahe*/
+.par-con{
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            
+        }
+        .main-con{
+            display: flex;
+            flex-direction: column;
+            gap: 50px;
+            /* height: 80vh; */
+            width: 500px;
+            align-items: center;
+
+        }
+      h1 {
+        font-family: "Bungee", sans-serif;
+        font-weight: 400;
+        font-style: normal;
+        font-size: 50px;
+
+        color: black;
+        text-align: center;
+      }

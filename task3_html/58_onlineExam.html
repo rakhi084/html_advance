@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>online exam</title>
+  </head>
+  <body>
+    <form>
+      <div class="timer">
+        Time Left: <span id="time">02:00</span>
+    </div>
+<!--online exam with timer-->
+      <p>1. What does HTML stand for?</p>
+      <input type="radio" name="q1" /> Hyper Text Markup Language<br />
+      <input type="radio" name="q1" /> Home Tool Markup Language<br />
+      <input type="radio" name="q1" /> Hyperlinks and Text Markup Language<br />
+
+      <br />
+      <p>1. What does HTML stand for?</p>
+      <input type="radio" name="q1" /> Hyper Text Markup Language<br />
+      <input type="radio" name="q1" /> Home Tool Markup Language<br />
+      <input type="radio" name="q1" /> Hyperlinks and Text Markup Language<br />
+
+      <br />
+      <p>1. What does HTML stand for?</p>
+      <input type="radio" name="q1" /> Hyper Text Markup Language<br />
+      <input type="radio" name="q1" /> Home Tool Markup Language<br />
+      <input type="radio" name="q1" /> Hyperlinks and Text Markup Language<br />
+
+      <br />
+      <p>1. What does HTML stand for?</p>
+      <input type="radio" name="q1" /> Hyper Text Markup Language<br />
+      <input type="radio" name="q1" /> Home Tool Markup Language<br />
+      <input type="radio" name="q1" /> Hyperlinks and Text Markup Language<br />
+    </form>
+  </body>
+  <script>
+    //timer logic 
+   let startingMinutes=5;
+   let time=startingMinutes*60;
+   const countdownEl=document.getElementById('time');
+setInterval(updateCountdown,1000);
+   function updateCountdown(){
+       const minutes=Math.floor(time/60);
+        let seconds=time%60;
+        seconds=seconds<10? '0'+seconds:seconds;
+    countdownEl.innerHTML=`${minutes}:${seconds}`;
+
+    time--;
+   }
+  </script>
+</html>
